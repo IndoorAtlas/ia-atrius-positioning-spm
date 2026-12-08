@@ -23,8 +23,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Atrius-Wayfinder/wayfinder-ios-sdk.git",
       "state" : {
-        "revision" : "a96dd1749d251a40c2574b2d181f68624d44ac82",
-        "version" : "4.2.9"
+        "revision" : "9c7ae4e220b80f97231ac6542fb6dcee7b53f373",
+        "version" : "4.2.10"
       }
     }
   ],
