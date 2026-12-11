@@ -17,14 +17,15 @@ In Xcode: **File → Add Package Dependencies…** and enter
 https://github.com/IndoorAtlas/ia-atrius-positioning-spm
 ```
 
-Prerelease versions must be selected explicitly (exact version), e.g. `2.0.0-alpha7`.
+Select version `2.0.0` or later (Up to Next Major is fine). Prerelease versions
+(e.g. `2.0.0-alpha7`) must be selected explicitly.
 
 Or in `Package.swift`:
 
 ```swift
 dependencies: [
     .package(url: "https://github.com/IndoorAtlas/ia-atrius-positioning-spm.git",
-             exact: "2.0.0-alpha7")
+             from: "2.0.0")
 ]
 ```
 

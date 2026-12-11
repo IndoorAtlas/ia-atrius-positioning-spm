@@ -18,8 +18,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "IAAtriusPositioningXCFramework",
-            url: "https://dl.cloudsmith.io/public/indooratlas/ios-public-alpha/raw/names/IAAtriusPositioning/versions/2.0.0-alpha7/IAAtriusPositioning-2.0.0-alpha7-b3e9f02.zip",
-            checksum: "46ec9706bba3f52c95e798d248b811e4f8a5d71ffb704ca8df6f054490441af1"
+            url: "https://dl.cloudsmith.io/public/indooratlas/ios-atrius-indooratlas-sdk/raw/names/IAAtriusPositioning/versions/2.0.0/IAAtriusPositioning-2.0.0-c32e2a9.zip",
+            checksum: "6ec60797e32fe5ec672cb5fee928c1316b6e6eb7f147ff60a13cb9a4edd7726b"
         ),
         .target(
             name: "IAAtriusPositioningWrapper",
